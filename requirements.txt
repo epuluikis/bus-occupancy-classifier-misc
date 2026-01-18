@@ -1,0 +1,5 @@
+inflection==0.5.1
+numpy==2.4.1
+matplotlib==3.10.8
+PyYAML==6.0.3
+tensorboard==2.20.0
